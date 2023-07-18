@@ -3,3 +3,6 @@
 * Setup planning notes
 * Create user stories
 * Learn how to play the game of checkers
+
+> ### July 18, 2023
+* Create a UML Diagram of all the classes and their members 
