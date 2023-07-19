@@ -5,4 +5,5 @@
 * Learn how to play the game of checkers
 
 > ### July 18, 2023
-* Create a UML Diagram of all the classes and their members 
+* Create a UML Diagram of all the classes and their members
+* Edit user stories and add in epics
