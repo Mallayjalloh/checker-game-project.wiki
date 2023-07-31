@@ -10,3 +10,4 @@
 
 > ### July 26, 2023
 * Edit user stories
+* Add an "epic" column in the sprint board
