@@ -11,3 +11,8 @@
 > ### July 26, 2023
 * Edit user stories
 * Add an "epic" column in the sprint board
+
+> ### August 9, 2023
+* Create a general user story for each class
+* Clone repository
+* Create skeleton for each class and check in code
