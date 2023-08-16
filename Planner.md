@@ -16,3 +16,7 @@
 * Create a general user story for each class
 * Clone repository
 * Create skeleton for each class and check in code
+
+> ### August 16, 2023
+* Focus on to-do list. Complete #47 and include missing methods
+* If time is available get started on #6 and #7
